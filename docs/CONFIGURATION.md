@@ -71,6 +71,11 @@ Retention and sample spacing are editable on the Settings page and applied live.
 Optical PIN entry parameters — only relevant for PIN-locked meters. A "pulse" is
 a block of bytes written to toggle the IR LED once.
 
+> Newer smart meters only react to visible light at their optical interface.
+> With these, PIN entry and recovery only work with a reader that has a visible
+> LED; no `pin:` tuning makes an IR-only read head work. See
+> [PIN-locked meters](../README.md#pin-locked-meters).
+
 | Field | Type | Default | Notes |
 |---|---|---|---|
 | `pulse` | hex string | 30 × `00` | Bytes written for a single LED flash. |
