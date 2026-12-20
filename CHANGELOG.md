@@ -6,6 +6,10 @@ All notable changes to smlgw are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- Docs: PIN entry and recovery on newer smart meters only work with a reader
+  that has a visible LED; IR-only read heads cannot enter the PIN. (#8)
+
 ## [1.1.0] - 2026-11-19
 
 ### Added

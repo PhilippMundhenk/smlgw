@@ -305,6 +305,12 @@ press"). On a meter's page, if no data is detected, use **PIN tools**:
 - **Bruteforce PIN** — sweeps the PIN space, watching the live SML stream.
   Progress is shown and it can be cancelled.
 
+> **Newer smart meters need a visible LED.** Many newer smart meters only react
+> to *visible* light at their optical interface (the PIN is normally entered
+> with a flashlight). With these, PIN entry and recovery only work if your
+> reader has a visible LED; an IR-only read head cannot enter the PIN, and the
+> tools will report that the meter did not unlock.
+
 ![PIN tools: send a known PIN, or bruteforce a range with a cancel button](docs/screenshots/pin-tools.png)
 
 Headless equivalent of the old `pin.sh`:
